@@ -4,10 +4,11 @@
 1. Provide a nearly-ready solution so we can get our it done faster.
 
 ###For the "Why" people?   
-*  Why not use scripting! We write good C# and have an established environment.  
+* Why not use scripting! We write good C# and have an established environment.  
   * No need to [clutter](https://www.google.com/search?q=clutter+and+stress) the environment.  
   * No need to make our environment more [expensive to maintain](https://www.google.com/search?q=Frequently+Forgotten+Fundamental+Facts+about+Software+Engineering).  Allowing them to pay us more money!
-*  Why not have many solutions for our jobs! One solution for all our jobs will foster reuse.  That includes third-party components that we lobbied to buy!
+* Why not have many solutions for our jobs! One solution for all our jobs will foster reuse.  That includes third-party components that we lobbied to buy!
+* Why isn't this a service and container a scheduler!  Why recreate the wheel! There are already scheduling applications; some mandated by your organization or by convention. Whether you use [Control-M](http://www.bmc.com/it-solutions/control-m.html) or [Windows Task Manager](https://en.wikipedia.org/wiki/Task_Manager_(Windows)) this application is of value.  
 
 ###How do I use this solution?
 1. Change name spaces, project names and assembly names to suite your standards.
