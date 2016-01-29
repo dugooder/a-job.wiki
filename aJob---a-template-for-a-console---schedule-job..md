@@ -1,5 +1,3 @@
-#aJob - a template for a console / schedule job.   
-
 ##Goals
 1. Do not repeat ourselves.  "Stay ~~thirsty~~ [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself) my friends!" 
 1. Organize what tends to become unorganized overtime in a system.
