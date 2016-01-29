@@ -1,5 +1,5 @@
 ###What is this?
-In every team I worked there is a need for a scheduled job.  Over time the jobs get developed in many ways; the diverse implementations make a mess.  Often I work on new development and I get the chance to set a design precedent. Considering maintenance over time and organizational factors I have settled on an approach.  This design has improved over time but at its core has always had a simple command pattern.
+On every team I worked there is a need for a scheduled job.  Over time the jobs get developed in many ways; the diverse implementations make a mess.  Often I work on new development and I get the chance to set a design precedent. Considering maintenance over time and organizational factors I have settled on an approach.  This design has improved over time but at its core has always had a simple command pattern.
 
 This GitHub project provides a template solution to create a windows (console) application.  Typically, it is scheduled with Windows Task manager or an enterprise scheduling tool.  
 
