@@ -1,17 +1,11 @@
-Use this solution as a template to create a windows (console) application. The application, "a job", is made up of plugins that you create. This is starting point for your job type application.
+###What is this?
+In every system I worked there is a need for a scheduled job.  Over time the jobs get developed in many ways; the diverse implementations makes a mess.  Often I work on new development and I get the chance to set a design precedent. Considering maintenance over time and organizational factors I have settled on an approach.  This approach grows and morphs but always has the basic job-step (command) design.
 
-###Goals
-1. Do not repeat ourselves.  "Stay ~~thirsty~~ [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself) my friends!" 
-1. Organize what tends to become unorganized overtime in a system.
-1. Provide a nearly-ready solution so we can get our work it done faster.
+This GitHub project provides a template solution to create a windows (console) application.  Typically it is scheduled with Windows Task manager or an enterprise scheduling tool.  
 
-###For the "Why" people?   
-* Why not use scripting! We write C# and have an established environment.  
-  * No need to [clutter](https://www.google.com/search?q=clutter+and+stress) the environment.  
-  * No need to make our environment more [expensive to maintain](https://www.google.com/search?q=Frequently+Forgotten+Fundamental+Facts+about+Software+Engineering).  Allowing them to pay us more money!
-* Why isn't this a service and contain a scheduler!  Why recreate the wheel! There are already scheduling applications; some mandated by your organization or by convention. Whether you use [Control-M](http://www.bmc.com/it-solutions/control-m.html) or [Windows Task Manager](https://en.wikipedia.org/wiki/Task_Manager_(Windows)) this application is of value.  
+I find every system different so I do not create a superset of job steps, i.e. extract data from a SQL Server.  This project provides a template for making a flexible and maintainable solution.
 
-###How do I use this solution?
+####How do I use this solution?
 1. Change name-spaces, project names and assembly names to suite your standards.
 1. Create command projects like the Hello World command project. Make sure it contains the following.
   * A class that inherits ```common.BaseCommand```; it implements ['ICommand'](https://en.wikipedia.org/wiki/Command_pattern).
