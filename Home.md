@@ -1,3 +1,5 @@
+Use this solution as a template to create a windows (console) application. The application, "a job", is made up of plugins that you create. This is starting point for your job type application.
+
 ###Goals
 1. Do not repeat ourselves.  "Stay ~~thirsty~~ [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself) my friends!" 
 1. Organize what tends to become unorganized overtime in a system.
