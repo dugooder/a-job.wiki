@@ -5,7 +5,7 @@ On every team I worked there is a need for a scheduled job.  Over time the jobs 
 
 This GitHub project provides a template solution to create a windows (console) application.  Typically, it is scheduled with Windows Task manager or an enterprise scheduling tool.  
 
-I find every system different so I do not create a standard set of job steps, i.e. extract data from a SQL Server.  This project will help you make a flexible and maintainable job-solution. It is not a turn-key application.
+I find every system too different to create a standard set of job steps, i.e. extract data from a SQL Server.  This project will help you make a flexible and maintainable job-solution. It is not a turn-key application.
 
 ####How do I use this solution?
 1. Change name-spaces, project names and assembly names to suite your standards.
