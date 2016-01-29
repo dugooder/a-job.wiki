@@ -20,3 +20,4 @@
   * name the assembly so that it gets loaded.  Currently configured for ```ajob*.dll```.
 1. Create a [unit test](http://blog.codinghorror.com/i-pity-the-fool-who-doesnt-write-unit-tests/) project the command project
 1. Create a job configuration file (XML).  One job configuration file per job.  Many jobs in one solution.  It should be of the format ```{jobname}_job.xml```. Look at the `Job1_job.xml`.
+1. Use a scheduler to execute the the job with the command ```supervisor.exe  Job1```.
