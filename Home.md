@@ -1,3 +1,5 @@
+[![Build status](https://ci.appveyor.com/api/projects/status/oixw6xn3m1o3nxk5?svg=true)](https://ci.appveyor.com/project/dugooder/a-job)
+
 ###What is this?
 On every team I worked there is a need for a scheduled job.  Over time the jobs get developed in many ways; the diverse implementations make a mess.  Often I work on new development and I get the chance to set a design precedent. Considering maintenance over time and organizational factors I have settled on an approach.  This design has improved over time but at its core has always had a simple command pattern.
 
